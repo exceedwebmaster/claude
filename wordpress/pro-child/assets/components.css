@@ -1,0 +1,31 @@
+/* Shared component CSS. Same file is copied to shopify/theme/assets/components.css.
+   Only token variables here, so a Figma change = rebuild tokens, no CSS edits. */
+
+.ex-container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-md); }
+
+.ex-button {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  font: 600 var(--text-md)/1.2 var(--font-body);
+  text-decoration: none;
+}
+.ex-button:hover { background: var(--color-secondary); }
+
+/* Figma: Section/Hero */
+.ex-hero { background: var(--color-surface); padding: var(--space-xl) 0; color: var(--color-text); }
+.ex-hero__inner { display: grid; gap: var(--space-lg); align-items: center; }
+.ex-hero__eyebrow { margin: 0 0 var(--space-sm); color: var(--color-accent); font: 600 var(--text-sm)/1.4 var(--font-body); text-transform: uppercase; letter-spacing: .08em; }
+.ex-hero__title { margin: 0 0 var(--space-md); font: 700 var(--text-2xl)/1.1 var(--font-heading); }
+.ex-hero__text { margin: 0 0 var(--space-lg); color: var(--color-text-muted); font: 400 var(--text-lg)/1.5 var(--font-body); }
+.ex-hero__media img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); }
+
+@media (min-width: 768px) {
+  .ex-hero { padding: var(--space-2xl) 0; }
+  .ex-hero__inner { grid-template-columns: 1fr 1fr; gap: var(--space-xl); }
+}
+@media (min-width: 1200px) {
+  .ex-hero__title { font-size: var(--text-3xl); }
+}

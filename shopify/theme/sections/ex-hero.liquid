@@ -1,0 +1,39 @@
+{%- comment -%} Figma: Section/Hero — same markup and classes as the WordPress [ex_hero] shortcode. {%- endcomment -%}
+
+<section class="ex-hero" id="ex-hero-{{ section.id }}">
+  <div class="ex-container ex-hero__inner">
+    <div class="ex-hero__content">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="ex-hero__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      {%- endif -%}
+      <h1 class="ex-hero__title">{{ section.settings.title | escape }}</h1>
+      {%- if section.settings.text != blank -%}
+        <p class="ex-hero__text">{{ section.settings.text | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.cta_label != blank -%}
+        <a class="ex-button" href="{{ section.settings.cta_url | default: '#' }}">{{ section.settings.cta_label | escape }}</a>
+      {%- endif -%}
+    </div>
+    {%- if section.settings.image != blank -%}
+      <div class="ex-hero__media">
+        {{ section.settings.image | image_url: width: 1440 | image_tag: widths: '375, 750, 1100, 1440', sizes: '(min-width: 768px) 50vw, 100vw', alt: section.settings.image.alt, loading: 'eager' }}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero (Figma)",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "title", "label": "Heading", "default": "Your headline here" },
+    { "type": "textarea", "id": "text", "label": "Text" },
+    { "type": "text", "id": "cta_label", "label": "Button label" },
+    { "type": "url", "id": "cta_url", "label": "Button link" },
+    { "type": "image_picker", "id": "image", "label": "Image" }
+  ],
+  "presets": [{ "name": "Hero (Figma)" }]
+}
+{% endschema %}

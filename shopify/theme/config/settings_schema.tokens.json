@@ -1,0 +1,61 @@
+[
+  {
+    "name": "Brand colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "ex_color_primary",
+        "label": "Primary",
+        "default": "#1F4FFF"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_primary_contrast",
+        "label": "Primary contrast",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_secondary",
+        "label": "Secondary",
+        "default": "#0E1A2B"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_accent",
+        "label": "Accent",
+        "default": "#FF7A3D"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_background",
+        "label": "Background",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_surface",
+        "label": "Surface",
+        "default": "#F4F6FA"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_text",
+        "label": "Text",
+        "default": "#121826"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_text_muted",
+        "label": "Text muted",
+        "default": "#5B6475"
+      },
+      {
+        "type": "color",
+        "id": "ex_color_border",
+        "label": "Border",
+        "default": "#E2E6EE"
+      }
+    ]
+  }
+]
